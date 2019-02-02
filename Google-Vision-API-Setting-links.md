@@ -4,8 +4,8 @@ Pricing & Setting GCP Vision API ~1000 images for free in a month. and after tha
 https://cloud.google.com/vision/docs/libraries
 https://cloud.google.com/vision/docs/detecting-text
 
-- Pricing
+- Pricing <br>
 https://cloud.google.com/vision/pricing#prices
 
-- Language Hint
+- Language Hint <br>
  https://cloud.google.com/vision/docs/languages
