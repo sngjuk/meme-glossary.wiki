@@ -1,4 +1,4 @@
-It's not that expensive to use,  ~1000 images for free in a month. and after that, 1.5$ / 1000 images.
+Pricing & Setting GCP Vision API ~1000 images for free in a month. and after that, 1.5$ / 1000 images.
 
 - Setting
 https://cloud.google.com/vision/docs/libraries
